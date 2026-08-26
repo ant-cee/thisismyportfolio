@@ -12076,13 +12076,13 @@ a:hover {
 }
 
 .text-color-main {
-  color: #F7EEA3;
-  -webkit-text-fill-color: #F7EEA3;
+  color: #5D8294;
+  -webkit-text-fill-color: #5D8294;
 }
 
 @supports (-webkit-background-clip: text) or (background-clip: text) {
   .text-color-main {
-    background-image: linear-gradient(135deg, #8CB051 0%, #F7EEA3 100%);
+    background-image: linear-gradient(135deg, #8CB051 0%, #5D8294 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     color: #0000;
@@ -12091,7 +12091,7 @@ a:hover {
 
 @media (max-width: 37.5em) {
   .text-color-main {
-    -webkit-text-fill-color: #F7EEA3;
+    -webkit-text-fill-color: #5D8294;
     background-image: none;
   }
 }
@@ -12123,18 +12123,18 @@ a:hover {
 }
 
 .cta-btn--hero {
-  color: #F7EEA3;
-  -webkit-text-fill-color: #F7EEA3;
+  color: #5D8294;
+  -webkit-text-fill-color: #5D8294;
   -webkit-border-image-slice: 1;
   border-style: solid;
   border-width: 2px;
-  border-image: linear-gradient(135deg, #8CB051 0%, #F7EEA3 100%);
+  border-image: linear-gradient(135deg, #8CB051 0%, #5D8294 100%);
   border-image-slice: 1;
 }
 
 @supports (-webkit-background-clip: text) or (background-clip: text) {
   .cta-btn--hero {
-    background-image: linear-gradient(135deg, #8CB051 0%, #F7EEA3 100%);
+    background-image: linear-gradient(135deg, #8CB051 0%, #5D8294 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     color: #0000;
@@ -12143,7 +12143,7 @@ a:hover {
 
 @media screen and (-ms-high-contrast: active), screen and (-ms-high-contrast: none) {
   .cta-btn--hero {
-    color: #F7EEA3 !important;
+    color: #5D8294 !important;
   }
 
   .cta-btn--hero:hover {
@@ -12153,14 +12153,14 @@ a:hover {
 
 @media (max-width: 37.5em) {
   .cta-btn--hero {
-    -webkit-text-fill-color: #F7EEA3;
+    -webkit-text-fill-color: #5D8294;
     background-image: none;
-    border: 2px solid #F7EEA3;
+    border: 2px solid #5D8294;
   }
 }
 
 .cta-btn--hero:after {
-  background-image: linear-gradient(135deg, #8CB051 0%, #F7EEA3 100%);
+  background-image: linear-gradient(135deg, #8CB051 0%, #5D8294 100%);
 }
 
 @media (max-width: 37.5em) {
@@ -12176,7 +12176,7 @@ a:hover {
 
 @media (max-width: 37.5em) {
   .cta-btn--hero:hover {
-    -webkit-text-fill-color: #F7EEA3;
+    -webkit-text-fill-color: #5D8294;
   }
 }
 
@@ -12194,7 +12194,7 @@ a:hover {
 }
 
 .cta-btn--resume:hover {
-  color: #F7EEA3;
+  color: #5D8294;
   text-decoration: none;
 }
 
@@ -12292,7 +12292,7 @@ section {
   height: 100%;
   clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
   background-color: #8CB051;
-  background-image: linear-gradient(135deg, #8CB051 0%, #F7EEA3 100%);
+  background-image: linear-gradient(135deg, #8CB051 0%, #5D8294 100%);
   border-top: 0;
   padding-bottom: 10%;
 }
@@ -12380,7 +12380,7 @@ section {
 #contact {
   clip-path: polygon(0 15vh, 100% 0, 100% 100%, 0 100%);
   color: #fff;
-  background-image: linear-gradient(135deg, #8CB051 0%, #F7EEA3 100%);
+  background-image: linear-gradient(135deg, #8CB051 0%, #5D8294 100%);
   margin-top: -10rem;
   margin-bottom: -1px;
   padding: 15rem 0 10rem;
@@ -12419,7 +12419,7 @@ section {
   height: 100vh;
   color: #272341;
   z-index: -1;
-  background: #fff;
+  background: #CFDEE6;
   border-bottom: 0;
   align-items: center;
   margin-bottom: 0;
@@ -12490,7 +12490,7 @@ section {
 
 #projects {
   color: #272341;
-  background-color: #fff;
+  background-color: #CFDEE6;
   margin-top: -10rem;
   padding-top: 15rem;
 }
@@ -12551,7 +12551,7 @@ section {
 }
 
 #projects .project-wrapper__text p > a {
-  color: #F7EEA3;
+  color: #5D8294;
 }
 
 #projects .project-wrapper__image {
